@@ -1,11 +1,8 @@
 cask "thaw" do
-  arch arm: "arm64", intel: "x86_64"
-
   version "0.1.0"
-  sha256 arm:   "f85b65679cca569ded8b1b74e65b345878feb56529cc7dd59da7c4a047a6b593",
-         intel: "27f02d2d1bf505eca731343439a1196296d234343e42be705cad70c3b3f75965"
+  sha256 "f85b65679cca569ded8b1b74e65b345878feb56529cc7dd59da7c4a047a6b593"
 
-  url "https://github.com/jeffreykentjr/thaw/releases/download/viewer-#{version}/Thaw-#{version}-macos-#{arch}.zip"
+  url "https://github.com/jeffreykentjr/thaw/releases/download/viewer-#{version}/Thaw-#{version}-macos-arm64.zip"
   name "Thaw"
   desc "Cooperative expedition game on a thawing world"
   homepage "https://github.com/jeffreykentjr/thaw"
@@ -16,6 +13,7 @@ cask "thaw" do
     strategy :github_latest
   end
 
+  depends_on arch: :arm64
   depends_on :macos
 
   app "Thaw.app"
