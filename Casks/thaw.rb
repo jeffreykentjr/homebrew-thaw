@@ -1,6 +1,6 @@
 cask "thaw" do
-  version "0.3.5"
-  sha256 "c9a2f5363bb2877a575e9b491460922fbe367a607e573df298561a3b72937d7c"
+  version "0.3.6"
+  sha256 "a6220e6c3b81a4af65bd7f232a903ea2fd9f36384541fd6cc8c3fe4d38a688fa"
 
   url "https://github.com/jeffreykentjr/thaw/releases/download/game-#{version}/Thaw-#{version}-macos-arm64.zip"
   name "Thaw"
